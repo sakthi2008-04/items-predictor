@@ -1,0 +1,48 @@
+    .login {
+        width: 350px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px lightgray;
+    }
+
+    .login h1 {
+        text-align: center;
+        color: #16a34a;
+    }
+
+    .login p {
+        text-align: center;
+        color: gray;
+    }
+
+    .login form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .login label {
+        margin-top: 15px;
+    }
+
+    .login input {
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid lightgray;
+        border-radius: 5px;
+    }
+
+    .login button {
+        margin-top: 20px;
+        padding: 10px;
+        background-color: #16a34a;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .login button:hover {
+        background-color: #15803d;
+    }

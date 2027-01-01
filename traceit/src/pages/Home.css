@@ -1,0 +1,29 @@
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1 {
+    font-size: 36px;
+    color: #15803d;
+}
+
+.home p {
+    font-size: 18px;
+    margin: 20px;
+}
+
+.home button {
+    padding: 12px 25px;
+    margin: 10px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.home button:hover {
+    background-color: #15803d;
+}

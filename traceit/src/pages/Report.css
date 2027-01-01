@@ -1,0 +1,49 @@
+.report {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px lightgray;
+}
+
+.report h1 {
+    text-align: center;
+    color: #16a34a;
+}
+
+.report form {
+    display: flex;
+    flex-direction: column;
+}
+
+.report label {
+    margin-top: 15px;
+}
+
+.report input,
+.report select,
+.report textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.report textarea {
+    height: 80px;
+}
+
+.report button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.report button:hover {
+    background-color: #15803d;
+}
